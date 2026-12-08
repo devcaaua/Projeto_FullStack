@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Define a codificacao para aceitar acentos. -->
+    <meta charset="UTF-8">
+
+    <!-- Ajusta a pagina para telas menores, como celulares. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Texto exibido na aba do navegador. -->
+    <title>Login - Sistema da Loja</title>
+
+    <!-- Importa o mesmo arquivo de estilos CSS. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Carrega o JavaScript da tela de login. -->
+    <script src="js/login.js" defer></script>
+</head>
+<body>
+    <main class="container" style="max-width: 480px;">
+        <!-- Cabecalho principal da pagina. -->
+        <header>
+            <h1>Acesso ao Sistema</h1>
+            <p>Entre com seu e-mail e senha para gerenciar os produtos.</p>
+        </header>
+
+        <!-- Formulario utilizado para realizar o login ou cadastro. -->
+        <section class="card">
+            <h2 id="tituloAcesso">Entrar</h2>
+
+            <form id="formLogin">
+                <!-- Campo de nome aparece apenas no modo cadastro. -->
+                <div id="campoNome" hidden>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" maxlength="150">
+                </div>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" maxlength="100" required>
+
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" maxlength="200" required>
+
+                <!-- Mensagens de sucesso ou erro aparecem neste elemento. -->
+                <p id="mensagem" role="status"></p>
+
+                <div class="botoes">
+                    <button type="submit" id="btnEntrar">Entrar</button>
+                    <button type="button" id="btnAlternar" class="secundario">Criar conta</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
